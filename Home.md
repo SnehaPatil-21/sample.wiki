@@ -1,5 +1,7 @@
-# Heading 1 
-Sample text here.
+# Table of Content 
+1. [My Table eg](#table-example)
+2. [My dog](#my-dog)
+3. [My email](#email-me)
 
 ## Table example
 | Information type | Description |
@@ -9,7 +11,17 @@ Sample text here.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-### Heading 3
-
+### My Dog!
+![](https://www.forbes.com/advisor/wp-content/uploads/2023/11/shih-tzu-temperament.jpeg.jpg)
 Welcome to the sample wiki!
+
+#### How to care for a Shitzu dog
+<div align="left">
+<a href="https://www.youtube.com/watch?v=xBV74">
+<img src="https://img.youtube.com/watch?v=xBV74.jpg style="width=100%">
+</a>
+</div>
+
+#### Email Me
+[snehagurjar9@gmail.com](mailto:snehagurjar9@gmail.com)
 
