@@ -18,7 +18,7 @@
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=5Txyw9vDZsU">
-<img src="https://dogtime.com/wp-content/uploads/sites/12/2023/10/GettyImages-184919092-e1698683026132.jpg?w=1024 style="width=100%">
+<img src="https://img.youtube.com/vi/5Txyw9vDZsU/0.jpg" style="width=50%">
 </a>
 </div>
 
